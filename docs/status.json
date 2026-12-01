@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T02:00:24.281338+00:00",
+  "updated_at": "2026-12-01T02:15:19.778770+00:00",
   "providers": {
     "cloudflare": {
       "provider": "cloudflare",
@@ -15,7 +15,7 @@
           "updated": "2026-11-11T05:05:06.331Z"
         }
       ],
-      "checked_at": "2026-12-01T02:00:21.471266+00:00",
+      "checked_at": "2026-12-01T02:15:15.986000+00:00",
       "source": "https://www.cloudflarestatus.com/api/v2/summary.json"
     },
     "aws": {
@@ -46,7 +46,7 @@
           "link": "https://status.aws.amazon.com/"
         }
       ],
-      "checked_at": "2026-12-01T02:00:21.763274+00:00",
+      "checked_at": "2026-12-01T02:15:16.196753+00:00",
       "source": "https://status.aws.amazon.com/rss/all.rss"
     },
     "azure": {
@@ -55,7 +55,7 @@
       "status": "operational",
       "description": "Latest items from official feed (0 recent)",
       "incidents": [],
-      "checked_at": "2026-12-01T02:00:21.926082+00:00",
+      "checked_at": "2026-12-01T02:15:16.347227+00:00",
       "source": "https://rssfeed.azure.status.microsoft/en-us/status/feed/"
     },
     "gcp": {
@@ -72,7 +72,7 @@
           "link": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
         }
       ],
-      "checked_at": "2026-12-01T02:00:22.022234+00:00",
+      "checked_at": "2026-12-01T02:15:16.458382+00:00",
       "source": "https://status.cloud.google.com/en/feed.atom"
     },
     "digitalocean": {
@@ -82,7 +82,7 @@
       "description": "All Systems Operational",
       "indicator": "none",
       "incidents": [],
-      "checked_at": "2026-12-01T02:00:22.087040+00:00",
+      "checked_at": "2026-12-01T02:15:16.601906+00:00",
       "source": "https://status.digitalocean.com/api/v2/summary.json"
     },
     "oracle": {
@@ -92,23 +92,16 @@
       "description": "Normal Performance",
       "indicator": "none",
       "incidents": [],
-      "checked_at": "2026-12-01T02:00:22.261717+00:00",
+      "checked_at": "2026-12-01T02:15:16.672902+00:00",
       "source": "https://ocistatus.oraclecloud.com/api/v2/status.json"
     },
     "m365_consumer": {
       "provider": "m365_consumer",
       "name": "Microsoft 365 (Consumer)",
-      "status": "degraded",
-      "description": "Microsoft's official consumer status reports degraded.",
-      "incidents": [
-        {
-          "name": "Some users in the United States may see delays in mail flow when using Microsoft Outlook",
-          "summary": "User impact: Users may see delays in mail flow when using Microsoft Outlook.\r\n\r\nCurrent status: We've identified that a routine service-side update resulted in a performance issue in the United States region. We've paused this deployment and are working on optimizing the impacted infrastructure to provide relief.\r\n\r\nStart time: Monday, November 30, 2026, at 9:00 PM UTC\r\n\r\nNext update by: Tuesday, December 1, 2026, at 3:00 PM UTC",
-          "status": "Service degradation",
-          "updated": "2026-12-01T01:34:40.507+00:00"
-        }
-      ],
-      "checked_at": "2026-12-01T02:00:22.301156+00:00",
+      "status": "operational",
+      "description": "Microsoft's official consumer status reports this service operational.",
+      "incidents": [],
+      "checked_at": "2026-12-01T02:15:16.788606+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -118,24 +111,17 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-01T02:00:22.301156+00:00",
+      "checked_at": "2026-12-01T02:15:16.788606+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
     "outlook_com": {
       "provider": "outlook_com",
       "name": "Outlook.com",
-      "status": "degraded",
-      "description": "Microsoft's official consumer status reports degraded.",
-      "incidents": [
-        {
-          "name": "Some users in the United States may see delays in mail flow when using Microsoft Outlook",
-          "summary": "User impact: Users may see delays in mail flow when using Microsoft Outlook.\r\n\r\nCurrent status: We've identified that a routine service-side update resulted in a performance issue in the United States region. We've paused this deployment and are working on optimizing the impacted infrastructure to provide relief.\r\n\r\nStart time: Monday, November 30, 2026, at 9:00 PM UTC\r\n\r\nNext update by: Tuesday, December 1, 2026, at 3:00 PM UTC",
-          "status": "Service degradation",
-          "updated": "2026-12-01T01:34:40.507+00:00"
-        }
-      ],
-      "checked_at": "2026-12-01T02:00:22.301156+00:00",
+      "status": "unknown",
+      "description": "Microsoft returned an unrecognized or unavailable status value.",
+      "incidents": [],
+      "checked_at": "2026-12-01T02:15:16.788606+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -145,7 +131,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-01T02:00:22.301156+00:00",
+      "checked_at": "2026-12-01T02:15:16.788606+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -159,7 +145,7 @@
       "timezone": "America/Chicago",
       "posts": [],
       "today_count": 0,
-      "checked_at": "2026-12-01T02:00:22.301829+00:00",
+      "checked_at": "2026-12-01T02:15:16.789473+00:00",
       "source": "https://fxtwitter.com/MSFT365Status/feed.xml?count=50",
       "account_url": "https://x.com/MSFT365Status",
       "description": "Actual posts published today, Central Time. Retrieved through a third-party RSS mirror.",
@@ -172,7 +158,7 @@
       "description": "Outlook front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-01T02:00:23.973186+00:00",
+      "checked_at": "2026-12-01T02:15:19.598700+00:00",
       "source": "https://outlook.office.com"
     },
     "teams_front_door": {
@@ -182,7 +168,7 @@
       "description": "Teams front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-01T02:00:24.109761+00:00",
+      "checked_at": "2026-12-01T02:15:19.689358+00:00",
       "source": "https://teams.microsoft.com"
     }
   }
