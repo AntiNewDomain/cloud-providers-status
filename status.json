@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:00:27.293281+00:00",
+  "updated_at": "2026-12-07T22:15:18.739760+00:00",
   "providers": {
     "cloudflare": {
       "provider": "cloudflare",
@@ -15,7 +15,7 @@
           "updated": "2026-11-11T05:05:06.331Z"
         }
       ],
-      "checked_at": "2026-12-07T22:00:23.006710+00:00",
+      "checked_at": "2026-12-07T22:15:15.548167+00:00",
       "source": "https://www.cloudflarestatus.com/api/v2/summary.json"
     },
     "aws": {
@@ -46,7 +46,7 @@
           "link": "https://status.aws.amazon.com/"
         }
       ],
-      "checked_at": "2026-12-07T22:00:23.284073+00:00",
+      "checked_at": "2026-12-07T22:15:15.864778+00:00",
       "source": "https://status.aws.amazon.com/rss/all.rss"
     },
     "azure": {
@@ -55,7 +55,7 @@
       "status": "operational",
       "description": "Latest items from official feed (0 recent)",
       "incidents": [],
-      "checked_at": "2026-12-07T22:00:23.517079+00:00",
+      "checked_at": "2026-12-07T22:15:16.177164+00:00",
       "source": "https://rssfeed.azure.status.microsoft/en-us/status/feed/"
     },
     "gcp": {
@@ -72,7 +72,7 @@
           "link": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
         }
       ],
-      "checked_at": "2026-12-07T22:00:23.603370+00:00",
+      "checked_at": "2026-12-07T22:15:16.278672+00:00",
       "source": "https://status.cloud.google.com/en/feed.atom"
     },
     "digitalocean": {
@@ -82,7 +82,7 @@
       "description": "All Systems Operational",
       "indicator": "none",
       "incidents": [],
-      "checked_at": "2026-12-07T22:00:23.745631+00:00",
+      "checked_at": "2026-12-07T22:15:16.403907+00:00",
       "source": "https://status.digitalocean.com/api/v2/summary.json"
     },
     "oracle": {
@@ -92,7 +92,7 @@
       "description": "Normal Performance",
       "indicator": "none",
       "incidents": [],
-      "checked_at": "2026-12-07T22:00:23.998889+00:00",
+      "checked_at": "2026-12-07T22:15:16.688508+00:00",
       "source": "https://ocistatus.oraclecloud.com/api/v2/status.json"
     },
     "m365_consumer": {
@@ -103,12 +103,12 @@
       "incidents": [
         {
           "name": "Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
-          "summary": "User impact: Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files.\r\n\r\nCurrent status: We've",
+          "summary": "User impact: Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files.\r\n\r\nCurrent status: Our service health monitoring alerted us to an increase in failures when users prompt Microsoft Copilot regarding local files. We've identified a recent service change that's causing impact and we're reversing this change to resolve the issue. \r\n\r\nStart time: Monday, December 7, 2026, at 6:00 PM UTC\r\n\r\nNext update by: Monday, December 7, 2026, at 11:00 PM UTC",
           "status": "Service degradation",
-          "updated": "2026-12-07T21:45:25.867+00:00"
+          "updated": "2026-12-07T22:05:09.38+00:00"
         }
       ],
-      "checked_at": "2026-12-07T22:00:24.065579+00:00",
+      "checked_at": "2026-12-07T22:15:16.830006+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -120,12 +120,12 @@
       "incidents": [
         {
           "name": "Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
-          "summary": "User impact: Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files.\r\n\r\nCurrent status: We've",
+          "summary": "User impact: Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files.\r\n\r\nCurrent status: Our service health monitoring alerted us to an increase in failures when users prompt Microsoft Copilot regarding local files. We've identified a recent service change that's causing impact and we're reversing this change to resolve the issue. \r\n\r\nStart time: Monday, December 7, 2026, at 6:00 PM UTC\r\n\r\nNext update by: Monday, December 7, 2026, at 11:00 PM UTC",
           "status": "Service degradation",
-          "updated": "2026-12-07T21:45:25.867+00:00"
+          "updated": "2026-12-07T22:05:09.38+00:00"
         }
       ],
-      "checked_at": "2026-12-07T22:00:24.065579+00:00",
+      "checked_at": "2026-12-07T22:15:16.830006+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -135,7 +135,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-07T22:00:24.065579+00:00",
+      "checked_at": "2026-12-07T22:15:16.830006+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -145,7 +145,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-07T22:00:24.065579+00:00",
+      "checked_at": "2026-12-07T22:15:16.830006+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -159,7 +159,7 @@
       "timezone": "America/Chicago",
       "posts": [],
       "today_count": 0,
-      "checked_at": "2026-12-07T22:00:24.066398+00:00",
+      "checked_at": "2026-12-07T22:15:16.830917+00:00",
       "source": "https://fxtwitter.com/MSFT365Status/feed.xml?count=50",
       "account_url": "https://x.com/MSFT365Status",
       "description": "Actual posts published today, Central Time. Retrieved through a third-party RSS mirror.",
@@ -172,7 +172,7 @@
       "description": "Outlook front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-07T22:00:26.799935+00:00",
+      "checked_at": "2026-12-07T22:15:18.452689+00:00",
       "source": "https://outlook.office.com"
     },
     "teams_front_door": {
@@ -182,7 +182,7 @@
       "description": "Teams front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-07T22:00:26.988099+00:00",
+      "checked_at": "2026-12-07T22:15:18.597457+00:00",
       "source": "https://teams.microsoft.com"
     }
   }
