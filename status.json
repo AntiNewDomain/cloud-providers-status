@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:00:28.161234+00:00",
+  "updated_at": "2026-12-09T21:15:29.636532+00:00",
   "providers": {
     "cloudflare": {
       "provider": "cloudflare",
@@ -9,13 +9,25 @@
       "indicator": "minor",
       "incidents": [
         {
+          "name": "Increased errors with Cloudflare Workers and Pages Uploads",
+          "status": "investigating",
+          "impact": "minor",
+          "updated": "2026-12-09T21:13:38.445Z"
+        },
+        {
+          "name": "Consumer WARP Errors",
+          "status": "investigating",
+          "impact": "minor",
+          "updated": "2026-12-09T21:06:43.940Z"
+        },
+        {
           "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "status": "identified",
           "impact": "minor",
           "updated": "2026-11-11T05:05:06.331Z"
         }
       ],
-      "checked_at": "2026-12-09T21:00:24.235552+00:00",
+      "checked_at": "2026-12-09T21:15:26.485009+00:00",
       "source": "https://www.cloudflarestatus.com/api/v2/summary.json"
     },
     "aws": {
@@ -46,7 +58,7 @@
           "link": "https://status.aws.amazon.com/"
         }
       ],
-      "checked_at": "2026-12-09T21:00:24.419685+00:00",
+      "checked_at": "2026-12-09T21:15:26.532323+00:00",
       "source": "https://status.aws.amazon.com/rss/all.rss"
     },
     "azure": {
@@ -55,7 +67,7 @@
       "status": "operational",
       "description": "Latest items from official feed (0 recent)",
       "incidents": [],
-      "checked_at": "2026-12-09T21:00:24.617855+00:00",
+      "checked_at": "2026-12-09T21:15:26.581456+00:00",
       "source": "https://rssfeed.azure.status.microsoft/en-us/status/feed/"
     },
     "gcp": {
@@ -72,7 +84,7 @@
           "link": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
         }
       ],
-      "checked_at": "2026-12-09T21:00:24.679692+00:00",
+      "checked_at": "2026-12-09T21:15:26.619773+00:00",
       "source": "https://status.cloud.google.com/en/feed.atom"
     },
     "digitalocean": {
@@ -82,7 +94,7 @@
       "description": "All Systems Operational",
       "indicator": "none",
       "incidents": [],
-      "checked_at": "2026-12-09T21:00:24.809513+00:00",
+      "checked_at": "2026-12-09T21:15:26.726482+00:00",
       "source": "https://status.digitalocean.com/api/v2/summary.json"
     },
     "oracle": {
@@ -92,23 +104,16 @@
       "description": "Normal Performance",
       "indicator": "none",
       "incidents": [],
-      "checked_at": "2026-12-09T21:00:24.899891+00:00",
+      "checked_at": "2026-12-09T21:15:26.818694+00:00",
       "source": "https://ocistatus.oraclecloud.com/api/v2/status.json"
     },
     "m365_consumer": {
       "provider": "m365_consumer",
       "name": "Microsoft 365 (Consumer)",
-      "status": "degraded",
-      "description": "Microsoft's official consumer status reports degraded.",
-      "incidents": [
-        {
-          "name": "Some users may be unable to send email messages to intended recipients through Outlook.com",
-          "summary": "User impact: Users may be unable to send email messages to intended recipients through Outlook.com.\r\n\r\nMore info: Users may be returned a Non-Delivery Report (NDR).\r\n\r\nCurrent status: We've identified problematic traffic contributing to impact and we're implementing remediation actions to block problematic IP addresses and reduce service load for affected users.\r\n\r\nStart time: Tuesday, December 8, 2026, at 12:00 AM UTC\r\n\r\nNext update by: Thursday, December 10, 2026, at 2:00 AM UTC",
-          "status": "Service degradation",
-          "updated": "2026-12-09T18:37:22.443+00:00"
-        }
-      ],
-      "checked_at": "2026-12-09T21:00:24.987021+00:00",
+      "status": "operational",
+      "description": "Microsoft's official consumer status reports this service operational.",
+      "incidents": [],
+      "checked_at": "2026-12-09T21:15:27.361578+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -118,24 +123,17 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-09T21:00:24.987021+00:00",
+      "checked_at": "2026-12-09T21:15:27.361578+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
     "outlook_com": {
       "provider": "outlook_com",
       "name": "Outlook.com",
-      "status": "degraded",
-      "description": "Microsoft's official consumer status reports degraded.",
-      "incidents": [
-        {
-          "name": "Some users may be unable to send email messages to intended recipients through Outlook.com",
-          "summary": "User impact: Users may be unable to send email messages to intended recipients through Outlook.com.\r\n\r\nMore info: Users may be returned a Non-Delivery Report (NDR).\r\n\r\nCurrent status: We've identified problematic traffic contributing to impact and we're implementing remediation actions to block problematic IP addresses and reduce service load for affected users.\r\n\r\nStart time: Tuesday, December 8, 2026, at 12:00 AM UTC\r\n\r\nNext update by: Thursday, December 10, 2026, at 2:00 AM UTC",
-          "status": "Service degradation",
-          "updated": "2026-12-09T18:37:22.443+00:00"
-        }
-      ],
-      "checked_at": "2026-12-09T21:00:24.987021+00:00",
+      "status": "unknown",
+      "description": "Microsoft returned an unrecognized or unavailable status value.",
+      "incidents": [],
+      "checked_at": "2026-12-09T21:15:27.361578+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -145,7 +143,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-09T21:00:24.987021+00:00",
+      "checked_at": "2026-12-09T21:15:27.361578+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -159,8 +157,8 @@
       "timezone": "America/Chicago",
       "posts": [],
       "today_count": 0,
-      "checked_at": "2026-12-09T21:00:24.988064+00:00",
-      "source": "https://fxtwitter.com/MSFT365Status/feed.xml?count=50",
+      "checked_at": "2026-12-09T21:15:27.362468+00:00",
+      "source": "https://nitter.mizuki.st/MSFT365Status/rss",
       "account_url": "https://x.com/MSFT365Status",
       "description": "Actual posts published today, Central Time. Retrieved through a third-party RSS mirror.",
       "possible_issue": false
@@ -172,7 +170,7 @@
       "description": "Outlook front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-09T21:00:27.832750+00:00",
+      "checked_at": "2026-12-09T21:15:29.379918+00:00",
       "source": "https://outlook.office.com"
     },
     "teams_front_door": {
@@ -182,7 +180,7 @@
       "description": "Teams front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-09T21:00:28.026335+00:00",
+      "checked_at": "2026-12-09T21:15:29.546524+00:00",
       "source": "https://teams.microsoft.com"
     }
   }
