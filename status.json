@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T20:45:17.249443+00:00",
+  "updated_at": "2026-12-14T21:00:29.910425+00:00",
   "providers": {
     "cloudflare": {
       "provider": "cloudflare",
@@ -15,7 +15,7 @@
           "updated": "2026-11-11T05:05:06.331Z"
         }
       ],
-      "checked_at": "2026-12-14T20:45:13.418667+00:00",
+      "checked_at": "2026-12-14T21:00:23.184862+00:00",
       "source": "https://www.cloudflarestatus.com/api/v2/summary.json"
     },
     "aws": {
@@ -46,7 +46,7 @@
           "link": "https://status.aws.amazon.com/"
         }
       ],
-      "checked_at": "2026-12-14T20:45:13.577204+00:00",
+      "checked_at": "2026-12-14T21:00:23.536794+00:00",
       "source": "https://status.aws.amazon.com/rss/all.rss"
     },
     "azure": {
@@ -55,7 +55,7 @@
       "status": "operational",
       "description": "Latest items from official feed (0 recent)",
       "incidents": [],
-      "checked_at": "2026-12-14T20:45:13.636082+00:00",
+      "checked_at": "2026-12-14T21:00:23.831016+00:00",
       "source": "https://rssfeed.azure.status.microsoft/en-us/status/feed/"
     },
     "gcp": {
@@ -72,7 +72,7 @@
           "link": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
         }
       ],
-      "checked_at": "2026-12-14T20:45:13.694608+00:00",
+      "checked_at": "2026-12-14T21:00:23.934336+00:00",
       "source": "https://status.cloud.google.com/en/feed.atom"
     },
     "digitalocean": {
@@ -82,7 +82,7 @@
       "description": "All Systems Operational",
       "indicator": "none",
       "incidents": [],
-      "checked_at": "2026-12-14T20:45:13.805661+00:00",
+      "checked_at": "2026-12-14T21:00:24.053418+00:00",
       "source": "https://status.digitalocean.com/api/v2/summary.json"
     },
     "oracle": {
@@ -92,7 +92,7 @@
       "description": "Normal Performance",
       "indicator": "none",
       "incidents": [],
-      "checked_at": "2026-12-14T20:45:13.879279+00:00",
+      "checked_at": "2026-12-14T21:00:24.219217+00:00",
       "source": "https://ocistatus.oraclecloud.com/api/v2/status.json"
     },
     "m365_consumer": {
@@ -101,7 +101,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-14T20:45:13.929133+00:00",
+      "checked_at": "2026-12-14T21:00:24.393981+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -111,7 +111,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-14T20:45:13.929133+00:00",
+      "checked_at": "2026-12-14T21:00:24.393981+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -121,7 +121,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-14T20:45:13.929133+00:00",
+      "checked_at": "2026-12-14T21:00:24.393981+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -131,7 +131,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-14T20:45:13.929133+00:00",
+      "checked_at": "2026-12-14T21:00:24.393981+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -145,35 +145,23 @@
       "timezone": "America/Chicago",
       "posts": [
         {
-          "text": "We've confirmed that the issue affecting multiple Microsoft 365 services due to an Azure DNS networking issue in West Europe has been resolved following mitigation and extended monitoring. More details can be found under MO1591835 in the Microsoft 365 admin center.",
-          "published_at": "2026-12-14T17:37:09+00:00",
-          "published_local": "11:37 AM CT",
-          "link": "https://x.com/MSFT365Status/status/2132530345392095532"
-        },
-        {
-          "text": "We've rerouted affected requests to alternate infrastructure, and telemetry is beginning to show signs of recovery across impacted Microsoft 365 services. We're continuing extended monitoring to confirm full recovery and will take further mitigation action if needed. More details can be found under MO1591835 in the Microsoft 365 admin center, as well as https://status.cloud.microsoft/ if the admin center is not available to you.",
-          "published_at": "2026-12-14T16:48:54+00:00",
-          "published_local": "10:48 AM CT",
-          "link": "https://x.com/MSFT365Status/status/2132518202143879429"
-        },
-        {
-          "text": "We've confirmed an issue affecting the Azure Front Door networking routing layer in West Europe, impacting multiple Microsoft 365 services. We're investigating the root cause and potential mitigation options. More details can be found under MO1591835 in the Microsoft 365 admin center, as well as https://status.cloud.microsoft/ if the admin center is not available to you.",
+          "text": "We've confirmed an issue affecting the Azure Front Door networking routing layer in West Europe, impacting multiple Microsoft 365 services. We're investigating the root cause and potential mitigation options. More details can be found under MO1591835 in the Microsoft 365 admin center, as well as status.cloud.microsoft/ if the admin center is not available to you.",
           "published_at": "2026-12-14T16:02:15+00:00",
           "published_local": "10:02 AM CT",
-          "link": "https://x.com/MSFT365Status/status/2132506464203710551",
+          "link": "http://nitter.mizuki.st/MSFT365Status/status/2132506464203710551#m",
           "possible_issue": true
         },
         {
-          "text": "We're investigating a network-level issue causing some users to be unable to access multiple Microsoft 365 services. For more information see MO1591835 in the Microsoft 365 admin center or https://status.cloud.microsoft/",
+          "text": "We're investigating a network-level issue causing some users to be unable to access multiple Microsoft 365 services. For more information see MO1591835 in the Microsoft 365 admin center or status.cloud.microsoft/",
           "published_at": "2026-12-14T15:03:46+00:00",
           "published_local": "9:03 AM CT",
-          "link": "https://x.com/MSFT365Status/status/2132491747120894050",
+          "link": "http://nitter.mizuki.st/MSFT365Status/status/2132491747120894050#m",
           "possible_issue": true
         }
       ],
-      "today_count": 4,
-      "checked_at": "2026-12-14T20:45:13.929603+00:00",
-      "source": "https://fxtwitter.com/MSFT365Status/feed.xml?count=50",
+      "today_count": 2,
+      "checked_at": "2026-12-14T21:00:24.394855+00:00",
+      "source": "https://nitter.mizuki.st/MSFT365Status/rss",
       "account_url": "https://x.com/MSFT365Status",
       "description": "Actual posts published today, Central Time. Retrieved through a third-party RSS mirror.",
       "possible_issue": true
@@ -185,7 +173,7 @@
       "description": "Outlook front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-14T20:45:17.056083+00:00",
+      "checked_at": "2026-12-14T21:00:29.654333+00:00",
       "source": "https://outlook.office.com"
     },
     "teams_front_door": {
@@ -195,7 +183,7 @@
       "description": "Teams front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-14T20:45:17.165244+00:00",
+      "checked_at": "2026-12-14T21:00:29.779305+00:00",
       "source": "https://teams.microsoft.com"
     }
   }
