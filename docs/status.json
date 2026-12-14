@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T04:15:31.940245+00:00",
+  "updated_at": "2026-12-14T04:30:30.105382+00:00",
   "providers": {
     "cloudflare": {
       "provider": "cloudflare",
@@ -15,7 +15,7 @@
           "updated": "2026-11-11T05:05:06.331Z"
         }
       ],
-      "checked_at": "2026-12-14T04:15:29.445217+00:00",
+      "checked_at": "2026-12-14T04:30:27.756108+00:00",
       "source": "https://www.cloudflarestatus.com/api/v2/summary.json"
     },
     "aws": {
@@ -46,7 +46,7 @@
           "link": "https://status.aws.amazon.com/"
         }
       ],
-      "checked_at": "2026-12-14T04:15:29.487429+00:00",
+      "checked_at": "2026-12-14T04:30:27.791722+00:00",
       "source": "https://status.aws.amazon.com/rss/all.rss"
     },
     "azure": {
@@ -57,13 +57,13 @@
       "incidents": [
         {
           "title": "Azure Storage experiencing issues across multiple regions",
-          "summary": "<p><strong>What happened</strong></p><p>Starting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also e...",
+          "summary": "<p><strong>Current Status</strong></p><p>Over 99.99% of impacted VMs reported as recovered.</p><p>Azure Database for PostgreSQL and MySQL have recovered, while Cosmos DB has recovered from the underlying storage impact. SQL DB is also nearing recovery from storage-related errors, although some database availability issues remain under investigation. Other dependent services are also showing strong...",
           "published": "Sun, 13 Dec 2026 18:00:00 Z",
           "severity": "outage",
           "link": "https://azure.status.microsoft/en-us/status/"
         }
       ],
-      "checked_at": "2026-12-14T04:15:29.582381+00:00",
+      "checked_at": "2026-12-14T04:30:27.863177+00:00",
       "source": "https://rssfeed.azure.status.microsoft/en-us/status/feed/"
     },
     "gcp": {
@@ -80,7 +80,7 @@
           "link": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
         }
       ],
-      "checked_at": "2026-12-14T04:15:29.673941+00:00",
+      "checked_at": "2026-12-14T04:30:27.916090+00:00",
       "source": "https://status.cloud.google.com/en/feed.atom"
     },
     "digitalocean": {
@@ -90,7 +90,7 @@
       "description": "All Systems Operational",
       "indicator": "none",
       "incidents": [],
-      "checked_at": "2026-12-14T04:15:29.733672+00:00",
+      "checked_at": "2026-12-14T04:30:27.974703+00:00",
       "source": "https://status.digitalocean.com/api/v2/summary.json"
     },
     "oracle": {
@@ -100,7 +100,7 @@
       "description": "Normal Performance",
       "indicator": "none",
       "incidents": [],
-      "checked_at": "2026-12-14T04:15:29.855090+00:00",
+      "checked_at": "2026-12-14T04:30:28.094142+00:00",
       "source": "https://ocistatus.oraclecloud.com/api/v2/status.json"
     },
     "m365_consumer": {
@@ -109,7 +109,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-14T04:15:29.972532+00:00",
+      "checked_at": "2026-12-14T04:30:28.171972+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -119,7 +119,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-14T04:15:29.972532+00:00",
+      "checked_at": "2026-12-14T04:30:28.171972+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -129,7 +129,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-14T04:15:29.972532+00:00",
+      "checked_at": "2026-12-14T04:30:28.171972+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -139,7 +139,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-14T04:15:29.972532+00:00",
+      "checked_at": "2026-12-14T04:30:28.171972+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -153,7 +153,7 @@
       "timezone": "America/Chicago",
       "posts": [],
       "today_count": 0,
-      "checked_at": "2026-12-14T04:15:29.973220+00:00",
+      "checked_at": "2026-12-14T04:30:28.172531+00:00",
       "source": "https://fxtwitter.com/MSFT365Status/feed.xml?count=50",
       "account_url": "https://x.com/MSFT365Status",
       "description": "Actual posts published today, Central Time. Retrieved through a third-party RSS mirror.",
@@ -166,7 +166,7 @@
       "description": "Outlook front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-14T04:15:31.047509+00:00",
+      "checked_at": "2026-12-14T04:30:29.262184+00:00",
       "source": "https://outlook.office.com"
     },
     "teams_front_door": {
@@ -176,7 +176,7 @@
       "description": "Teams front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-14T04:15:31.303720+00:00",
+      "checked_at": "2026-12-14T04:30:29.518126+00:00",
       "source": "https://teams.microsoft.com"
     }
   }
