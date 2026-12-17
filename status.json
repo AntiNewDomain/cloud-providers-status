@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:30:27.741720+00:00",
+  "updated_at": "2026-12-17T20:45:43.997333+00:00",
   "providers": {
     "cloudflare": {
       "provider": "cloudflare",
@@ -27,7 +27,7 @@
           "updated": "2026-11-11T05:05:06.331Z"
         }
       ],
-      "checked_at": "2026-12-17T20:30:24.348487+00:00",
+      "checked_at": "2026-12-17T20:45:28.247040+00:00",
       "source": "https://www.cloudflarestatus.com/api/v2/summary.json"
     },
     "aws": {
@@ -58,7 +58,7 @@
           "link": "https://status.aws.amazon.com/"
         }
       ],
-      "checked_at": "2026-12-17T20:30:24.519524+00:00",
+      "checked_at": "2026-12-17T20:45:28.281703+00:00",
       "source": "https://status.aws.amazon.com/rss/all.rss"
     },
     "azure": {
@@ -67,7 +67,7 @@
       "status": "operational",
       "description": "Latest items from official feed (0 recent)",
       "incidents": [],
-      "checked_at": "2026-12-17T20:30:24.573521+00:00",
+      "checked_at": "2026-12-17T20:45:28.466627+00:00",
       "source": "https://rssfeed.azure.status.microsoft/en-us/status/feed/"
     },
     "gcp": {
@@ -78,13 +78,13 @@
       "incidents": [
         {
           "title": "RESOLVED: Multiple services were experiencing issues in the europe-west2 region.",
-          "summary": "<p> Incident began at <strong>2026-10-19 23:00</strong> and ended at <strong>2026-10-20 05:08</strong> <span>(all times are <strong>US/Pacific</strong>).</span></p><div class=\"cBIRi14aVDP__status-update-text\"><h1>Incident Report</h1>\n<h2>Summary</h2>\n<p>On Monday, 19 Oct 2026 at 22:53 US/Pacific (Tuesday, 20 Oct 2026, 06:53 BST), a data center facility that hosts europe-west2-b, a zone within the ...",
+          "summary": "<p> Incident began at <strong>2026-10-19 23:00</strong> and ended at <strong>2026-10-20 05:08</strong> <span>(all times are <strong>US/Pacific</strong>).</span></p><div class=\"cBIRi14aVDP__status-update-text\"># Incident Report\n\n## Summary\n\nOn Monday, 19 Oct 2026 at 22:53 US/Pacific (Tuesday, 20 Oct 2026, 06:53 BST), a data center facility that hosts europe-west2-b, a zone within the europe-west2 c...",
           "published": "2026-11-05T06:17:42+00:00",
           "severity": "resolved",
           "link": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
         }
       ],
-      "checked_at": "2026-12-17T20:30:24.634339+00:00",
+      "checked_at": "2026-12-17T20:45:28.521732+00:00",
       "source": "https://status.cloud.google.com/en/feed.atom"
     },
     "digitalocean": {
@@ -94,7 +94,7 @@
       "description": "All Systems Operational",
       "indicator": "none",
       "incidents": [],
-      "checked_at": "2026-12-17T20:30:24.737563+00:00",
+      "checked_at": "2026-12-17T20:45:28.580200+00:00",
       "source": "https://status.digitalocean.com/api/v2/summary.json"
     },
     "oracle": {
@@ -104,7 +104,7 @@
       "description": "Service Disruption",
       "indicator": "major",
       "incidents": [],
-      "checked_at": "2026-12-17T20:30:24.805213+00:00",
+      "checked_at": "2026-12-17T20:45:28.703481+00:00",
       "source": "https://ocistatus.oraclecloud.com/api/v2/status.json"
     },
     "m365_consumer": {
@@ -113,7 +113,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-17T20:30:24.861757+00:00",
+      "checked_at": "2026-12-17T20:45:28.878454+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -123,7 +123,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-17T20:30:24.861757+00:00",
+      "checked_at": "2026-12-17T20:45:28.878454+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -133,7 +133,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-17T20:30:24.861757+00:00",
+      "checked_at": "2026-12-17T20:45:28.878454+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -143,7 +143,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-17T20:30:24.861757+00:00",
+      "checked_at": "2026-12-17T20:45:28.878454+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -157,28 +157,16 @@
       "timezone": "America/Chicago",
       "posts": [
         {
-          "text": "We've completed our additional workstreams, and after a period of monitoring, we've determined service functionality is fully restored. For more information, please see MO1596765 in the admin center.",
-          "published_at": "2026-12-17T13:31:47+00:00",
-          "published_local": "7:31 AM CT",
-          "link": "https://x.com/MSFT365Status/status/2133555761158508612"
-        },
-        {
-          "text": "We've determined auto-retry mechanisms are operating as intended, which may be providing some relief from impact. Previously affected users may no longer be experiencing repeated log in prompts, or HTTP 503 errors when attempting to sign-in to multiple Microsoft 365 applications. We're conducting further analysis to ensure service functionality is fully restored. For additional information, please see MO1596765 in the admin center.",
-          "published_at": "2026-12-17T10:32:58+00:00",
-          "published_local": "4:32 AM CT",
-          "link": "https://x.com/MSFT365Status/status/2133510761389379993"
-        },
-        {
           "text": "We're investigating an issue which may be preventing users from accessing, or signing-in to multiple Microsoft 365 applications. Affected users may encounter repeated login prompts, or HTTP 503 errors. For more information, please see MO1596765 in the admin center.",
           "published_at": "2026-12-17T08:58:22+00:00",
           "published_local": "2:58 AM CT",
-          "link": "https://x.com/MSFT365Status/status/2133486953408364797",
+          "link": "http://nitter.mizuki.st/MSFT365Status/status/2133486953408364797#m",
           "possible_issue": true
         }
       ],
-      "today_count": 3,
-      "checked_at": "2026-12-17T20:30:24.862592+00:00",
-      "source": "https://fxtwitter.com/MSFT365Status/feed.xml?count=50",
+      "today_count": 1,
+      "checked_at": "2026-12-17T20:45:28.879048+00:00",
+      "source": "https://nitter.mizuki.st/MSFT365Status/rss",
       "account_url": "https://x.com/MSFT365Status",
       "description": "Actual posts published today, Central Time. Retrieved through a third-party RSS mirror.",
       "possible_issue": true
@@ -190,7 +178,7 @@
       "description": "Outlook front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-17T20:30:27.518137+00:00",
+      "checked_at": "2026-12-17T20:45:43.110939+00:00",
       "source": "https://outlook.office.com"
     },
     "teams_front_door": {
@@ -200,7 +188,7 @@
       "description": "Teams front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-17T20:30:27.657557+00:00",
+      "checked_at": "2026-12-17T20:45:43.387069+00:00",
       "source": "https://teams.microsoft.com"
     }
   }
