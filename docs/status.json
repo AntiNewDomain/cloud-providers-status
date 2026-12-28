@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:45:38.357798+00:00",
+  "updated_at": "2026-12-28T16:00:32.391617+00:00",
   "providers": {
     "cloudflare": {
       "provider": "cloudflare",
@@ -21,15 +21,22 @@
           "updated": "2026-11-11T05:05:06.331Z"
         }
       ],
-      "checked_at": "2026-12-28T15:45:21.684844+00:00",
+      "checked_at": "2026-12-28T16:00:29.351539+00:00",
       "source": "https://www.cloudflarestatus.com/api/v2/summary.json"
     },
     "aws": {
       "provider": "aws",
       "name": "Amazon Web Services",
-      "status": "degraded",
+      "status": "operational",
       "description": "Latest items from official feed (3 recent)",
       "incidents": [
+        {
+          "title": "Service is operating normally: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+          "summary": "Between 12:30 AM and 6:56 AM PST, we experienced an issue that caused agent and queue counts to be displayed as zero in Real-Time Metrics reports and Real-Time Metrics data retrieved via API to be inaccurate. During this time, flows that use real-time queue metrics, such as checks for agent availability or the number of contacts in a queue, may have routed contacts differently than expected, and h...",
+          "published": "Mon, 28 Dec 2026 07:46:36 PST",
+          "severity": "resolved",
+          "link": "https://status.aws.amazon.com/"
+        },
         {
           "title": "Service impact: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
           "summary": "We are seeing early signs of recovery for the Real-Time Metrics issue in the EU-CENTRAL-1 Region. We will provide you with another update by 7:45 AM PST or sooner if we have additional information to share.",
@@ -43,16 +50,9 @@
           "published": "Mon, 28 Dec 2026 06:14:43 PST",
           "severity": "degraded",
           "link": "https://status.aws.amazon.com/"
-        },
-        {
-          "title": "Service disruption: Increased Error Rates",
-          "summary": "We are providing an update on the disruption affecting the Middle East (UAE) (me-central-1) Region. After a thorough assessment, we have determined that we are unable to restore access to the resources and data hosted exclusively in the mec1-az2 Availability Zone. We continue to work on recovering regional resources, as well as zonal resources hosted in the other affected Availability Zones (mec1-...",
-          "published": "Tue, 15 Sep 2026 03:27:10 PDT",
-          "severity": "outage",
-          "link": "https://status.aws.amazon.com/"
         }
       ],
-      "checked_at": "2026-12-28T15:45:21.976179+00:00",
+      "checked_at": "2026-12-28T16:00:29.541193+00:00",
       "source": "https://status.aws.amazon.com/rss/all.rss"
     },
     "azure": {
@@ -61,7 +61,7 @@
       "status": "operational",
       "description": "Latest items from official feed (0 recent)",
       "incidents": [],
-      "checked_at": "2026-12-28T15:45:22.105984+00:00",
+      "checked_at": "2026-12-28T16:00:29.584190+00:00",
       "source": "https://rssfeed.azure.status.microsoft/en-us/status/feed/"
     },
     "gcp": {
@@ -78,7 +78,7 @@
           "link": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
         }
       ],
-      "checked_at": "2026-12-28T15:45:22.205346+00:00",
+      "checked_at": "2026-12-28T16:00:29.660888+00:00",
       "source": "https://status.cloud.google.com/en/feed.atom"
     },
     "digitalocean": {
@@ -88,7 +88,7 @@
       "description": "All Systems Operational",
       "indicator": "none",
       "incidents": [],
-      "checked_at": "2026-12-28T15:45:22.381964+00:00",
+      "checked_at": "2026-12-28T16:00:29.726338+00:00",
       "source": "https://status.digitalocean.com/api/v2/summary.json"
     },
     "oracle": {
@@ -98,7 +98,7 @@
       "description": "Normal Performance",
       "indicator": "none",
       "incidents": [],
-      "checked_at": "2026-12-28T15:45:22.619730+00:00",
+      "checked_at": "2026-12-28T16:00:29.832538+00:00",
       "source": "https://ocistatus.oraclecloud.com/api/v2/status.json"
     },
     "m365_consumer": {
@@ -107,7 +107,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-28T15:45:22.800943+00:00",
+      "checked_at": "2026-12-28T16:00:29.874755+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -117,7 +117,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-28T15:45:22.800943+00:00",
+      "checked_at": "2026-12-28T16:00:29.874755+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -127,7 +127,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-28T15:45:22.800943+00:00",
+      "checked_at": "2026-12-28T16:00:29.874755+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -137,7 +137,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-28T15:45:22.800943+00:00",
+      "checked_at": "2026-12-28T16:00:29.874755+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -151,8 +151,8 @@
       "timezone": "America/Chicago",
       "posts": [],
       "today_count": 0,
-      "checked_at": "2026-12-28T15:45:22.801960+00:00",
-      "source": "https://nitter.mizuki.st/MSFT365Status/rss",
+      "checked_at": "2026-12-28T16:00:29.875709+00:00",
+      "source": "https://fxtwitter.com/MSFT365Status/feed.xml?count=50",
       "account_url": "https://x.com/MSFT365Status",
       "description": "Actual posts published today, Central Time. Retrieved through a third-party RSS mirror.",
       "possible_issue": false
@@ -164,7 +164,7 @@
       "description": "Outlook front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-28T15:45:38.202549+00:00",
+      "checked_at": "2026-12-28T16:00:32.119316+00:00",
       "source": "https://outlook.office.com"
     },
     "teams_front_door": {
@@ -174,7 +174,7 @@
       "description": "Teams front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-28T15:45:38.297201+00:00",
+      "checked_at": "2026-12-28T16:00:32.279565+00:00",
       "source": "https://teams.microsoft.com"
     }
   }
