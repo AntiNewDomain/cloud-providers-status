@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:30:41.595844+00:00",
+  "updated_at": "2026-12-31T19:45:33.564293+00:00",
   "providers": {
     "cloudflare": {
       "provider": "cloudflare",
@@ -15,7 +15,7 @@
           "updated": "2026-12-21T15:35:44.060Z"
         }
       ],
-      "checked_at": "2026-12-31T19:30:24.051031+00:00",
+      "checked_at": "2026-12-31T19:45:16.600677+00:00",
       "source": "https://www.cloudflarestatus.com/api/v2/summary.json"
     },
     "aws": {
@@ -46,7 +46,7 @@
           "link": "https://status.aws.amazon.com/"
         }
       ],
-      "checked_at": "2026-12-31T19:30:24.309549+00:00",
+      "checked_at": "2026-12-31T19:45:16.838476+00:00",
       "source": "https://status.aws.amazon.com/rss/all.rss"
     },
     "azure": {
@@ -55,7 +55,7 @@
       "status": "operational",
       "description": "Latest items from official feed (0 recent)",
       "incidents": [],
-      "checked_at": "2026-12-31T19:30:24.402744+00:00",
+      "checked_at": "2026-12-31T19:45:16.940824+00:00",
       "source": "https://rssfeed.azure.status.microsoft/en-us/status/feed/"
     },
     "gcp": {
@@ -72,7 +72,7 @@
           "link": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
         }
       ],
-      "checked_at": "2026-12-31T19:30:24.495265+00:00",
+      "checked_at": "2026-12-31T19:45:17.037230+00:00",
       "source": "https://status.cloud.google.com/en/feed.atom"
     },
     "digitalocean": {
@@ -82,7 +82,7 @@
       "description": "All Systems Operational",
       "indicator": "none",
       "incidents": [],
-      "checked_at": "2026-12-31T19:30:24.563360+00:00",
+      "checked_at": "2026-12-31T19:45:17.151844+00:00",
       "source": "https://status.digitalocean.com/api/v2/summary.json"
     },
     "oracle": {
@@ -92,7 +92,7 @@
       "description": "Normal Performance",
       "indicator": "none",
       "incidents": [],
-      "checked_at": "2026-12-31T19:30:24.742919+00:00",
+      "checked_at": "2026-12-31T19:45:17.319134+00:00",
       "source": "https://ocistatus.oraclecloud.com/api/v2/status.json"
     },
     "m365_consumer": {
@@ -101,7 +101,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-31T19:30:24.893509+00:00",
+      "checked_at": "2026-12-31T19:45:17.367254+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -111,7 +111,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-31T19:30:24.893509+00:00",
+      "checked_at": "2026-12-31T19:45:17.367254+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -121,7 +121,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-31T19:30:24.893509+00:00",
+      "checked_at": "2026-12-31T19:45:17.367254+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -131,7 +131,7 @@
       "status": "operational",
       "description": "Microsoft's official consumer status reports this service operational.",
       "incidents": [],
-      "checked_at": "2026-12-31T19:30:24.893509+00:00",
+      "checked_at": "2026-12-31T19:45:17.367254+00:00",
       "source": "https://status.cloud.microsoft/api/posts/m365Consumer",
       "status_page": "https://status.cloud.microsoft/"
     },
@@ -145,7 +145,7 @@
       "timezone": "America/Chicago",
       "posts": [],
       "today_count": 0,
-      "checked_at": "2026-12-31T19:30:24.894374+00:00",
+      "checked_at": "2026-12-31T19:45:17.368145+00:00",
       "source": "https://nitter.mizuki.st/MSFT365Status/rss",
       "account_url": "https://x.com/MSFT365Status",
       "description": "Actual posts published today, Central Time. Retrieved through a third-party RSS mirror.",
@@ -158,7 +158,7 @@
       "description": "Outlook front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-31T19:30:41.289964+00:00",
+      "checked_at": "2026-12-31T19:45:33.293010+00:00",
       "source": "https://outlook.office.com"
     },
     "teams_front_door": {
@@ -168,7 +168,7 @@
       "description": "Teams front door reachable \u2014 the front door loads and redirects to the Microsoft login page. A green probe only proves the front door loads, not that the service works.",
       "consecutive_failures": 0,
       "incidents": [],
-      "checked_at": "2026-12-31T19:30:41.448881+00:00",
+      "checked_at": "2026-12-31T19:45:33.443666+00:00",
       "source": "https://teams.microsoft.com"
     }
   }
